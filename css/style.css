@@ -1,0 +1,372 @@
+/* =================================
+   1. BASE & THEME TOKENS
+================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg: #0b0b0b;
+    --surface: #141414;
+    --gold: #c9a45c;
+    --ivory: #f5f0e6;
+    --muted: #aaa49a;
+    --border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--ivory);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+}
+
+/* =================================
+   2. HERO, ABOUT & EDUCATION
+================================= */
+.hero {
+    max-width: 1150px;
+    min-height: 85vh;
+    margin: auto;
+    padding: 80px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.hero h1 span,
+.section h2 span {
+    color: var(--gold);
+}
+
+.hero h2 {
+    color: var(--muted);
+    font-size: 23px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.eyebrow) {
+    color: var(--muted);
+    margin-bottom: 30px;
+}
+
+.hero-image img {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border: 2px solid var(--gold);
+    border-radius: 15px;
+}
+
+.section {
+    max-width: 1150px;
+    margin: auto;
+    padding: 90px 30px;
+}
+
+.section h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.section > p:not(.eyebrow) {
+    color: var(--muted);
+    max-width: 800px;
+}
+
+.education-card {
+    background: var(--surface);
+    border-left: 3px solid var(--gold);
+    padding: 25px;
+    border-radius: 5px;
+}
+
+.education-card h3 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.education-card p {
+    color: var(--muted);
+}
+
+/* =================================
+   3. TIMELINE & FOOTER
+================================= */
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 45px auto 0;
+    padding-left: 35px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 5px;
+    bottom: 5px;
+    width: 2px;
+    background: linear-gradient(to bottom, transparent, var(--gold), var(--gold), transparent);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -33px;
+    top: 25px;
+    width: 14px;
+    height: 14px;
+    background: var(--gold);
+    border: 3px solid var(--bg);
+    border-radius: 50%;
+    box-shadow: 0 0 12px var(--gold);
+}
+
+.timeline-content {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 25px;
+    transition: 0.3s ease;
+}
+
+.timeline-content:hover {
+    transform: translateX(8px);
+    border-color: rgba(201, 164, 92, 0.6);
+}
+
+.timeline-date {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.timeline-content h3 {
+    color: var(--ivory);
+    margin: 10px 0;
+}
+
+.timeline-content p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+footer {
+    background: #101010;
+    border-top: 1px solid var(--border);
+    padding: 25px;
+    text-align: center;
+    color: var(--muted);
+}
+
+footer a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+/* =================================
+   4. BOOTSTRAP + TAILWIND OVERRIDES
+================================= */
+#skills .card,
+#projects .card,
+#contact .card {
+    background-color: var(--surface) !important;
+    border: 1px solid var(--border) !important;
+    color: #ffffff;
+}
+
+#skills .card:hover,
+#projects .card:hover {
+    border-color: rgba(201, 164, 92, 0.6) !important;
+}
+
+#skills h2 span,
+#skills .skill-title,
+#projects h2 span,
+#projects .card-body > div:first-child > span,
+#projects a,
+#contact h2 span {
+    color: var(--gold) !important;
+    text-decoration: none;
+}
+
+#projects a:hover {
+    text-decoration: underline;
+}
+
+#skills .skill-badge {
+    background-color: var(--bg) !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+    border: 1px solid rgba(201, 164, 92, 0.35) !important;
+    font-weight: 500;
+    padding: 0.45rem 0.75rem;
+    border-radius: 999px;
+}
+
+#projects .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#projects .card-body > div:last-child {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-top: 1px solid var(--border);
+    padding-top: 12px;
+    margin-top: 20px;
+}
+
+#projects .card-body > div:last-child span {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+#contact .form-control {
+    background-color: var(--bg) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    color: #ffffff !important;
+}
+
+#contact .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+#contact .form-control:focus {
+    border-color: var(--gold) !important;
+    box-shadow: 0 0 0 0.2rem rgba(201, 164, 92, 0.25) !important;
+}
+
+#contact button[type="submit"],
+.cv-btn-primary {
+    background-color: var(--gold) !important;
+    color: var(--bg) !important;
+    border: 1px solid var(--gold) !important;
+    transition: opacity 0.2s ease;
+}
+
+#contact button[type="submit"]:hover,
+.cv-btn-primary:hover {
+    opacity: 0.9;
+}
+
+.cv-btn-outline {
+    background-color: transparent !important;
+    color: var(--gold) !important;
+    border: 1px solid rgba(201, 164, 92, 0.7) !important;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.cv-btn-outline:hover {
+    background-color: rgba(201, 164, 92, 0.15) !important;
+    color: var(--gold) !important;
+}
+
+.cv-modal-content {
+    background-color: var(--surface) !important;
+    border: 1px solid rgba(201, 164, 92, 0.35) !important;
+    color: #ffffff;
+}
+.hero .btn {
+    background-color: var(--gold);
+    color: var(--bg);
+    border: 1px solid var(--gold);
+    padding: 0.65rem 1.35rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: opacity 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.hero .btn:hover {
+    opacity: 0.9;
+}
+
+.hero .secondary-btn {
+    background-color: transparent;
+    color: var(--gold);
+    border: 1px solid rgba(201, 164, 92, 0.7);
+}
+
+.hero .secondary-btn:hover {
+    background-color: rgba(201, 164, 92, 0.15);
+    color: var(--gold);
+}
+
+
+/* =================================
+   5. RESPONSIVE & MOTION
+================================= */
+@media (max-width: 900px) {
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 650px) {
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 50px;
+    }
+
+    .hero-image img {
+        width: 220px;
+        height: 250px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .section {
+        padding: 60px 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        scroll-behavior: auto !important;
+    }
+}
