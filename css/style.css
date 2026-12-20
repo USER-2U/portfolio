@@ -384,3 +384,8 @@ footer a {
 .project-toggle-btn:hover {
     text-decoration: underline;
 }
+.project-toggle-btn:focus-visible {
+    outline: 2px solid #c9a45c !important;
+    outline-offset: 3px;
+    border-radius: 4px;
+}
