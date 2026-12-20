@@ -370,3 +370,17 @@ footer a {
         scroll-behavior: auto !important;
     }
 }
+.project-toggle-btn,
+.project-toggle-btn:hover,
+.project-toggle-btn:focus,
+.project-toggle-btn:active {
+    color: #c9a45c !important;
+    background: transparent !important;
+    border: 0 !important;
+    padding: 0 !important;
+    text-decoration: none;
+}
+
+.project-toggle-btn:hover {
+    text-decoration: underline;
+}
