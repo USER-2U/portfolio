@@ -117,3 +117,20 @@ if (contactForm && formStatus) {
         }
     });
 }
+// =====================================
+// 3. PROJECT CARD DETAILS TOGGLE
+// =====================================
+
+document.querySelectorAll('.project-toggle-btn').forEach((btn) => {
+    const targetSelector = btn.getAttribute('data-bs-target');
+    const target = targetSelector ? document.querySelector(targetSelector) : null;
+    if (!target) return;
+
+    target.addEventListener('show.bs.collapse', () => {
+        btn.textContent = 'Hide ↑';
+    });
+
+    target.addEventListener('hide.bs.collapse', () => {
+        btn.textContent = 'Details →';
+    });
+});

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tewodros Abera | Personal Portfolio</title>
+    <title>Fasil Yared | Personal Portfolio</title>
 
     <!-- Local Bootstrap 5.3 CSS (Offline) -->
     <link rel="stylesheet" href="css/bootstrap.min.css">
@@ -65,7 +65,7 @@
         <section id="home" class="hero">
             <div class="hero-content">
                 <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
-                <h1>I'm <span>Tewodros Abera</span></h1>
+                <h1>I'm <span>Fasil Yared</span></h1>
                 <h2>Aspiring Technology Professional</h2>
                 <p>
                     I am a university student passionate about technology,
@@ -77,7 +77,7 @@
             </div>
 
             <div class="hero-image">
-                <img src="images/pic.jpeg" alt="Portrait of Tewodros Abera">
+                <img src="images/pic.jpeg" alt="Portrait of Fasil Yared">
             </div>
         </section>
 
@@ -86,7 +86,7 @@
             <p class="eyebrow">GET TO KNOW ME</p>
             <h2>About <span>Me</span></h2>
             <p>
-                My name is Tewodros Abera. I am a student interested in
+                My name is Fasil Yared. I am a student interested in
                 technology and personal development. I believe in
                 learning through practice, solving problems, and
                 improving my knowledge every day.
@@ -225,7 +225,7 @@
                     </p>
                 </div>
 
-                <div class="row g-4">
+                <div class="row g-4 align-items-start">
                     <!-- UniHub Card -->
                     <div class="col-md-6 col-lg-4">
                         <article class="card h-100 bg-[#141414] text-white border border-white/10 rounded-2xl overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:border-[#c9a45c]/60">
@@ -236,12 +236,31 @@
                                     </span>
                                     <h3 class="card-title text-xl font-semibold mb-2">UniHub</h3>
                                     <p class="card-text text-sm text-white/75 leading-relaxed">
-                                        University community hub with email-verified student auth, announcements, event RSVPs, forum discussions, and lost-and-found reporting.
+                                        University community hub with email-verified student auth, announcements, and event RSVPs.
                                     </p>
+
+                                    <div class="collapse mt-3" id="unihubDetails">
+                                        <div class="pt-3 border-t border-white/10 text-xs text-white/75 space-y-2">
+                                            <p class="m-0">
+                                                Full university information and community portal featuring campus announcements, academic resources, discussion forums, and lost-and-found reporting.
+                                            </p>
+                                            <ul class="list-disc pl-4 m-0 space-y-1 text-white/70">
+                                                <li>Firebase v13.5.1 Authentication &amp; Firestore</li>
+                                                <li>Event RSVPs and real-time community threads</li>
+                                            </ul>
+                                        </div>
+                                    </div>
                                 </div>
                                 <div class="mt-5 pt-3 border-t border-white/10 flex items-center justify-between text-xs text-white/60">
                                     <span>HTML • CSS • JS • Firestore</span>
-                                    <a href="#contact" class="text-[#c9a45c] hover:underline font-medium">Details →</a>
+                                    <button type="button"
+                                            class="text-[#c9a45c] hover:underline font-medium bg-transparent border-0 p-0 project-toggle-btn"
+                                            data-bs-toggle="collapse"
+                                            data-bs-target="#unihubDetails"
+                                            aria-expanded="false"
+                                            aria-controls="unihubDetails">
+                                        Details →
+                                    </button>
                                 </div>
                             </div>
                         </article>
@@ -257,12 +276,31 @@
                                     </span>
                                     <h3 class="card-title text-xl font-semibold mb-2">Offline Portfolio System</h3>
                                     <p class="card-text text-sm text-white/75 leading-relaxed">
-                                        Personal portfolio engineered for zero-CDN local asset delivery with Bootstrap 5.3.9, Tailwind v4, and async Formspree submission.
+                                        Personal portfolio engineered for zero-CDN local asset delivery and async Formspree contact.
                                     </p>
+
+                                    <div class="collapse mt-3" id="portfolioDetails">
+                                        <div class="pt-3 border-t border-white/10 text-xs text-white/75 space-y-2">
+                                            <p class="m-0">
+                                                Built with Bootstrap 5.3.9, Tailwind CSS v4, and native JavaScript for fast, offline-ready performance.
+                                            </p>
+                                            <ul class="list-disc pl-4 m-0 space-y-1 text-white/70">
+                                                <li>Protocol-aware CV download handler using <code>fetch()</code> / <code>Blob</code></li>
+                                                <li>In-page CV preview modal and async Formspree submission</li>
+                                            </ul>
+                                        </div>
+                                    </div>
                                 </div>
                                 <div class="mt-5 pt-3 border-t border-white/10 flex items-center justify-between text-xs text-white/60">
                                     <span>Bootstrap • Tailwind • JS</span>
-                                    <a href="#contact" class="text-[#c9a45c] hover:underline font-medium">Details →</a>
+                                    <button type="button"
+                                            class="text-[#c9a45c] hover:underline font-medium bg-transparent border-0 p-0 project-toggle-btn"
+                                            data-bs-toggle="collapse"
+                                            data-bs-target="#portfolioDetails"
+                                            aria-expanded="false"
+                                            aria-controls="portfolioDetails">
+                                        Details →
+                                    </button>
                                 </div>
                             </div>
                         </article>
@@ -325,7 +363,7 @@
                               class="card p-4 p-md-5 rounded-2xl">
                             <div class="mb-3">
                                 <label for="name" class="form-label text-sm text-white/80">Your Name</label>
-                                <input type="text" id="name" name="name" class="form-control" placeholder="Tewodros Abera" autocomplete="name" required>
+                                <input type="text" id="name" name="name" class="form-control" placeholder="Fasil Yared" autocomplete="name" required>
                             </div>
 
                             <div class="mb-3">
@@ -354,7 +392,7 @@
 
     <!-- FOOTER -->
     <footer>
-        <p>&copy; 2026 Tewodros Abera. All Rights Reserved.</p>
+        <p>&copy; 2026 Fasil Yared. All Rights Reserved.</p>
         <a href="#home">Back to Top ↑</a>
     </footer>
 
@@ -364,13 +402,13 @@
             <div class="modal-content cv-modal-content">
                 <div class="modal-header border-bottom border-secondary border-opacity-25">
                     <h5 class="modal-title text-white" id="cvModalLabel">
-                        Tewodros Abera — <span class="text-[#c9a45c]">CV</span>
+                        Fasil Yared — <span class="text-[#c9a45c]">CV</span>
                     </h5>
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body p-0" style="height: 75vh;">
                     <iframe src="assets/CV.pdf"
-                            title="Tewodros Abera CV Preview"
+                            title="Fasil Yared CV Preview"
                             class="w-100 h-100 border-0"></iframe>
                 </div>
                 <div class="modal-footer border-top border-secondary border-opacity-25">
